@@ -1,0 +1,7 @@
+*.pth
+*.zip
+media/
+venv/
+__pycache__/
+*.pyc
+.env
